@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Substitua pelo domínio oficial em produção (ex: https://teacherfernanda.com.br/sitemap.xml)
+Sitemap: https://teacher-fernanda.vercel.app/sitemap.xml

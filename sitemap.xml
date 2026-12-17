@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <!-- Substitua https://teacher-fernanda.vercel.app pelo domínio final ao publicar -->
+  <url>
+    <loc>https://teacher-fernanda.vercel.app/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://teacher-fernanda.vercel.app/assets/teacher-fernanda-studio.jpg</image:loc>
+      <image:title>Teacher Fernanda — Professora de Inglês Particular Online e em Franca SP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://teacher-fernanda.vercel.app/assets/teacher-fernanda-hero.png</image:loc>
+      <image:title>Aulas Particulares de Inglês, Idiomas e Reforço Escolar 2027 — Teacher Fernanda</image:title>
+    </image:image>
+  </url>
+</urlset>
